@@ -1,0 +1,12 @@
+{
+  "botName": "MILON BOT B2",
+  "owner": "Milon Hasan",
+  "author": "Milon Hasan",
+  "version": "2.0.0",
+  "defaults": {
+    "unprefix": false,
+    "botEnabled": true,
+    "welcomeEnabled": true
+  },
+  "groups": {}
+}
