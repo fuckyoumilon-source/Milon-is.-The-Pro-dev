@@ -1,0 +1,12 @@
+{
+  "name": "milon-bot-b2",
+  "version": "2.0.0",
+  "description": "MILON BOT B2 system scaffold for integration with an existing GoatBot B2 source",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "fs-extra": "^11.3.0"
+  }
+}
